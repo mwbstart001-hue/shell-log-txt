@@ -1,0 +1,24 @@
+[2026-04-11 02:13:39] [INFO] ==========================================
+[2026-04-11 02:13:39] [INFO] TXT 转 MD 批量转换工具启动
+[2026-04-11 02:13:39] [INFO] 脚本版本: 1.0
+[2026-04-11 02:13:39] [INFO] 开始时间: 2026-04-11 02:13:39
+[2026-04-11 02:13:40] [INFO] 日志文件: ./logs/txt2md_20260411_021339.log
+[2026-04-11 02:13:40] [INFO] ==========================================
+[2026-04-11 02:13:40] [INFO] 开始扫描目录: /Users/lucas/Documents/LearnWorkSpace/dogfooding第三期/05-shell-txt/03-kimi/test_files
+[2026-04-11 02:13:40] [INFO] 找到 1 个 .txt 文件
+[2026-04-11 02:13:40] [INFO] 备份目录: /Users/lucas/Documents/LearnWorkSpace/dogfooding第三期/05-shell-txt/03-kimi/custom_backup
+[2026-04-11 02:13:40] [INFO] ==========================================
+[2026-04-11 02:13:40] [INFO] 正在处理: /Users/lucas/Documents/LearnWorkSpace/dogfooding第三期/05-shell-txt/03-kimi/test_files/notes.txt
+[2026-04-11 02:13:40] [INFO]   - 文件大小: 28B
+[2026-04-11 02:13:40] [INFO]   - 创建时间: 2026-04-11 02:13:39
+[2026-04-11 02:13:40] [INFO] 转换成功: /Users/lucas/Documents/LearnWorkSpace/dogfooding第三期/05-shell-txt/03-kimi/test_files/notes.txt -> /Users/lucas/Documents/LearnWorkSpace/dogfooding第三期/05-shell-txt/03-kimi/test_files/notes.md
+[2026-04-11 02:13:40] [INFO] 备份成功: /Users/lucas/Documents/LearnWorkSpace/dogfooding第三期/05-shell-txt/03-kimi/test_files/notes.txt -> /Users/lucas/Documents/LearnWorkSpace/dogfooding第三期/05-shell-txt/03-kimi/custom_backup/20260411/notes.txt
+[2026-04-11 02:13:40] [INFO] ==========================================
+[2026-04-11 02:13:40] [INFO] 转换报告
+[2026-04-11 02:13:40] [INFO] ==========================================
+[2026-04-11 02:13:40] [INFO] 结束时间: 2026-04-11 02:13:40
+[2026-04-11 02:13:40] [INFO] 总文件数: 1
+[2026-04-11 02:13:40] [INFO] 转换成功: 1
+[2026-04-11 02:13:40] [INFO] 转换失败: 0
+[2026-04-11 02:13:40] [INFO] 成功率: 100.00%
+[2026-04-11 02:13:40] [INFO] ==========================================
